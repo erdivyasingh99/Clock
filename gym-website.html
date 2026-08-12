@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitZone Gym</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#111;color:#fff;line-height:1.6}
+header{background:#000;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:28px;font-weight:bold;color:#ff3c00}
+nav a{color:#fff;text-decoration:none;margin-left:25px}
+nav a:hover{color:#ff3c00}
+.hero{min-height:90vh;display:flex;align-items:center;padding:80px 8%;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80") center/cover}
+.hero-content{max-width:650px}.hero h1{font-size:60px;line-height:1.1;margin-bottom:20px}.hero h1 span,.section-title span,.about-content h2 span{color:#ff3c00}
+.hero p{font-size:18px;color:#ddd;margin-bottom:30px}
+.btn{display:inline-block;background:#ff3c00;color:#fff;padding:14px 30px;text-decoration:none;font-weight:bold;border-radius:5px}
+.btn:hover{background:#fff;color:#ff3c00}
+section{padding:80px 8%}.section-title{text-align:center;margin-bottom:50px}.section-title h2{font-size:40px}.section-title p{color:#aaa}
+.services,.pricing,.contact{background:#181818}
+.service-container,.pricing-container,.trainer-container{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.service-card,.price-card{background:#222;padding:35px;text-align:center;border-radius:8px}
+.service-card:hover{transform:translateY(-5px)}.service-icon{font-size:45px}.service-card h3{color:#ff3c00}
+.service-card p,.about-content p{color:#bbb}
+.about-container{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-image img{width:100%;border-radius:10px}.about-content h2{font-size:40px;margin-bottom:20px}
+.about-list{list-style:none;margin:20px 0}.about-list li{margin:8px 0}.about-list li::before{content:"✓";color:#ff3c00;margin-right:10px}
+.price-card.featured{border:2px solid #ff3c00;transform:scale(1.05)}.price{font-size:40px;font-weight:bold;color:#ff3c00;margin:20px 0}.price span{font-size:15px;color:#aaa}
+.price-card ul{list-style:none;margin-bottom:30px}.price-card li{margin:10px;color:#ccc}
+.trainer-card{background:#181818;text-align:center;border-radius:10px;overflow:hidden}.trainer-card img{width:100%;height:300px;object-fit:cover}.trainer-card h3{margin-top:15px}.trainer-card p{color:#ff3c00;margin-bottom:20px}
+.contact-container{max-width:800px;margin:auto}.contact-form{display:grid;gap:15px}.contact-form input,.contact-form textarea{width:100%;padding:15px;background:#222;border:1px solid #444;color:#fff;border-radius:5px}.contact-form textarea{height:150px}.contact-form button{border:0;cursor:pointer;font-size:16px}
+footer{background:#000;text-align:center;padding:25px;color:#aaa}footer span{color:#ff3c00}
+@media(max-width:900px){nav{display:none}.hero h1{font-size:45px}.service-container,.pricing-container,.trainer-container,.about-container{grid-template-columns:1fr}.price-card.featured{transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">FITZONE</div>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#trainers">Trainers</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>BUILD YOUR <span>PERFECT BODY</span></h1>
+<p>Join FitZone Gym and transform your body with professional trainers, modern equipment and personalized workout plans.</p>
+<a href="#pricing" class="btn">Join Now</a>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="section-title"><h2>Our <span>Services</span></h2><p>Everything you need for your fitness journey.</p></div>
+<div class="service-container">
+<div class="service-card"><div class="service-icon">🏋️</div><h3>Weight Training</h3><p>Build strength and muscle with modern weight training equipment.</p></div>
+<div class="service-card"><div class="service-icon">🏃</div><h3>Cardio Training</h3><p>Improve your stamina and cardiovascular health with our cardio programs.</p></div>
+<div class="service-card"><div class="service-icon">🧘</div><h3>Yoga & Fitness</h3><p>Improve flexibility, balance and mental wellness with guided sessions.</p></div>
+</div>
+</section>
+
+<section id="about">
+<div class="about-container">
+<div class="about-image"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=80" alt="Gym Workout"></div>
+<div class="about-content">
+<h2>About <span>FitZone</span></h2>
+<p>FitZone is a modern fitness center designed to help people achieve their fitness goals.</p>
+<p>Whether you want to lose weight, build muscle or simply stay healthy, our expert trainers are here to guide you.</p>
+<ul class="about-list"><li>Modern Gym Equipment</li><li>Professional Trainers</li><li>Personalized Workout Plans</li><li>Clean & Hygienic Environment</li></ul>
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</div>
+</section>
+
+<section class="pricing" id="pricing">
+<div class="section-title"><h2>Membership <span>Plans</span></h2><p>Choose the plan that works best for you.</p></div>
+<div class="pricing-container">
+<div class="price-card"><h3>Basic</h3><div class="price">₹999 <span>/month</span></div><ul><li>Gym Access</li><li>Cardio Equipment</li><li>Locker Facility</li><li>Basic Workout Plan</li></ul><a href="#contact" class="btn">Choose Plan</a></div>
+<div class="price-card featured"><h3>Premium</h3><div class="price">₹1,999 <span>/month</span></div><ul><li>Everything in Basic</li><li>Personal Trainer</li><li>Diet Plan</li><li>Advanced Workout Plan</li></ul><a href="#contact" class="btn">Choose Plan</a></div>
+<div class="price-card"><h3>Ultimate</h3><div class="price">₹2,999 <span>/month</span></div><ul><li>Everything in Premium</li><li>One-to-One Training</li><li>Nutrition Consultation</li><li>Fitness Assessment</li></ul><a href="#contact" class="btn">Choose Plan</a></div>
+</div>
+</section>
+
+<section id="trainers">
+<div class="section-title"><h2>Our <span>Trainers</span></h2><p>Train with experienced fitness professionals.</p></div>
+<div class="trainer-container">
+<div class="trainer-card"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80" alt="Trainer"><h3>Rahul Sharma</h3><p>Strength Coach</p></div>
+<div class="trainer-card"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=80" alt="Trainer"><h3>Priya Singh</h3><p>Fitness Trainer</p></div>
+<div class="trainer-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Trainer"><h3>Anita Patel</h3><p>Yoga Instructor</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-title"><h2>Get In <span>Touch</span></h2><p>Ready to start your fitness journey?</p></div>
+<div class="contact-container">
+<form class="contact-form">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<input type="tel" placeholder="Your Phone" required>
+<textarea placeholder="Your Message"></textarea>
+<button type="submit" class="btn">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer><p>© 2026 <span>FitZone Gym</span>. All Rights Reserved.</p></footer>
+</body>
+</html>
